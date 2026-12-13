@@ -1,0 +1,41 @@
+no,item_id,stage,reason
+1,ntrex-0207,Kurmanji→English,Meaning is already distorted in the English intermediate translation.
+2,ntrex-0282,Kurmanji→English,The English intermediate translation does not preserve the source meaning.
+3,ntrex-0779,Kurmanji→English,The main semantic mismatch appears in the Kurmanji-to-English stage.
+4,ntrex-0741,Kurmanji→English,The English intermediate output contains a source-meaning mismatch.
+5,ntrex-1003,Kurmanji→English,The error is present before the English-to-Turkish stage.
+6,ntrex-0647,Kurmanji→English,The English intermediate translation changes or omits source information.
+7,ntrex-1405,Kurmanji→English,The main mismatch originates in the first translation stage.
+8,ntrex-0454,Kurmanji→English,The English intermediate translation does not accurately represent the Kurmanji input.
+9,ntrex-0906,Kurmanji→English,The semantic error is already visible in the English intermediate text.
+10,ntrex-1248,Kurmanji→English,The first-stage translation introduces a meaning discrepancy.
+11,ntrex-1046,Kurmanji→English,The English intermediate translation loses source meaning.
+12,ntrex-0308,Kurmanji→English,The mismatch originates in the Kurmanji-to-English translation.
+13,ntrex-1119,Kurmanji→English,The English intermediate text is inconsistent with the source meaning.
+14,ntrex-0586,Kurmanji→English,The first-stage output contains the principal semantic error.
+15,ntrex-1453,Kurmanji→English,The meaning shift is already present in the English intermediate translation.
+16,ntrex-0773,Kurmanji→English,The Kurmanji-to-English stage introduces the main discrepancy.
+17,ntrex-1316,Kurmanji→English,The English intermediate translation does not preserve the source meaning.
+18,ntrex-0974,Kurmanji→English,The error appears before Turkish generation.
+19,ntrex-0112,Kurmanji→English,The first-stage translation contains the main meaning mismatch.
+20,ntrex-0922,Kurmanji→English,The English intermediate output diverges from the Kurmanji source.
+21,ntrex-1584,Kurmanji→English,The main semantic discrepancy is present in the English intermediate text.
+22,ntrex-1970,No clear stage-specific error,No unambiguous error can be attributed to either translation stage.
+23,ntrex-0630,No clear stage-specific error,No unambiguous error can be attributed to either translation stage.
+24,ntrex-1723,Kurmanji→English,The English intermediate translation contains the principal mismatch.
+25,ntrex-0790,Kurmanji→English,The first-stage output does not fully preserve the source meaning.
+26,ntrex-0185,Kurmanji→English,The semantic divergence is already present in the English intermediate translation.
+27,ntrex-0443,Kurmanji→English,The Kurmanji-to-English stage is the likely source of the mismatch.
+28,ntrex-0791,Kurmanji→English,The English intermediate output differs from the source meaning.
+29,ntrex-1591,Kurmanji→English,The main error occurs in the first translation stage.
+30,ntrex-1585,Kurmanji→English,The English intermediate translation contains the meaning shift.
+31,ntrex-1525,Kurmanji→English,The source meaning is not accurately carried into the English intermediate text.
+32,ntrex-0697,Kurmanji→English,The first-stage translation introduces the main discrepancy.
+33,ntrex-0568,Kurmanji→English,The mismatch is visible in the English intermediate output.
+34,ntrex-0815,Kurmanji→English,The main semantic error originates in Kurmanji-to-English translation.
+35,ntrex-1726,Kurmanji→English,The English intermediate text does not preserve the source meaning.
+36,ntrex-1313,Kurmanji→English,The first-stage translation contains the principal semantic mismatch.
+37,ntrex-1451,Kurmanji→English,The discrepancy is already present before Turkish translation.
+38,ntrex-0312,Kurmanji→English,The Kurmanji-to-English output introduces the likely meaning error.
+39,ntrex-0856,Kurmanji→English,The English intermediate translation diverges from the source.
+40,ntrex-1218,Kurmanji→English,The main mismatch appears at the first translation stage.
